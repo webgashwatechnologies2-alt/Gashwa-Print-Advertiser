@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "proImg": "/product/1.jpg",
+    "title": "Custom Ceramic Mug",
+    "slug": "custom-ceramic-mug",
+    "price": "199.00",
+    "delPrice": "250.00",
+    "brand": "Gashwa",
+    "size": "Standard"
+  },
+  {
+    "id": 2,
+    "proImg": "/product/2.jpg",
+    "title": "Premium Visiting Cards",
+    "slug": "premium-visiting-cards",
+    "price": "499.00",
+    "delPrice": "599.00",
+    "brand": "Gashwa",
+    "size": "Standard"
+  },
+  {
+    "id": 3,
+    "proImg": "/product/3.jpg",
+    "title": "Corporate Trophy",
+    "slug": "corporate-trophy",
+    "price": "850.00",
+    "delPrice": "1000.00",
+    "brand": "Gashwa",
+    "size": "M"
+  },
+  {
+    "id": 4,
+    "proImg": "/product/4.jpg",
+    "title": "Personalized Photo Frame",
+    "slug": "personalized-photo-frame",
+    "price": "399.00",
+    "delPrice": "450.00",
+    "brand": "Gashwa",
+    "size": "8x10"
+  },
+  {
+    "id": 5,
+    "proImg": "/product/5.jpg",
+    "title": "A4 Laminated Menu",
+    "slug": "a4-laminated-menu",
+    "price": "49.00",
+    "delPrice": "60.00",
+    "brand": "Gashwa",
+    "size": "A4"
+  },
+  {
+    "id": 6,
+    "proImg": "/product/6.jpg",
+    "title": "ID Card with Lanyard",
+    "slug": "id-card-with-lanyard",
+    "price": "149.00",
+    "delPrice": "180.00",
+    "brand": "Gashwa",
+    "size": "Standard"
+  }
+]
